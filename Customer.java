@@ -1,14 +1,17 @@
 package Practice;
 //accountNumber, name, balance, accountType, email.
 public class Customer {
-	private int accountNumber;
+	private static int nextAccountNumber = 1000; 
+    private int accountNumber; 
     private String name;
     private double balance;
     private String accountType;
     private String email;
     
-    public Customer(int accountNumber, String name, double balance, String accountType, String email) {
-        this.accountNumber = accountNumber;
+
+    
+    public Customer(String name, double balance, String accountType, String email) {
+    	this.accountNumber = nextAccountNumber++; 
         this.name = name;
         this.balance = balance;
         this.accountType = accountType;
